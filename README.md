@@ -1,20 +1,11 @@
-# Hi there 👋
+# Miro Kuru
 
-🌱 I’m currently transitioning to data science from software engineering and just finished an extensive structured learning path for a Data Scientist from SuperDataScience.
+Senior software engineer in Helsinki: data platforms (Databricks, AWS), backend, and AI-native development with Claude Code agents.
 
-Have a look at [my portfolio](https://mirokuru.github.io/mirokuru/) in GitHub.
+Most of my code is in private repositories. Products I've built and shipped myself:
 
-<!--
-**mirokuru/mirokuru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- **[kamu.education](https://kamu.education)**: real-time LLM voice tutor (TypeScript, React, Vertex AI, Cloud Run)
+- **Hakkuuvahti**: Sentinel-1/2 satellite monitoring of large forest clearings, flagged for human review (Python, Next.js, Postgres)
+- **[Luontokartoittaja](https://luontokartoittaja.org)**: nature mapping app for Android, iOS and web (React, Capacitor, Playwright)
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/mirokuru)
